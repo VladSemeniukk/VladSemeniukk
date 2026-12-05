@@ -17,7 +17,7 @@ Flutter developer from Lutsk, Ukraine. I build mobile apps that feel good to use
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,cs,dotnet,cpp,git,github,githubactions,figma,androidstudio" />
+    <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,apple,cs,dotnet,cpp,git,github,figma" />
   </a>
 </p>
 
